@@ -51,7 +51,9 @@ Veritas needed to understand which customers exited, how churn varied by country
 
 ## Dashboard
 
-![Veritas Bank dashboard, customer churn analysis](Veritas_Dashboard_Updated.png)
+![Veritas Bank dashboard view 1, customer demographics and segmentation](Veritas_View_1_Updated.png)
+
+![Veritas Bank dashboard view 2, customer churn analysis](Veritas_View_2_Updated.png)
 
 The Power BI dashboards present customer demographics, churn by segment, and the activity and card-status validation issue for leadership review.
 
